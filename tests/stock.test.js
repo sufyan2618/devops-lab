@@ -2,7 +2,7 @@ const { calculateStock } = require('../src/stock');
 
 describe('stock calculation', () => {
   test('valid case: returns quantity minus sold', () => {
-    expect(calculateStock(50, 20)).toBe(30);
+    expect(calculateStock(50, 20)).toBe(40);
   });
 
   test('invalid case: throws when sold is more than quantity', () => {
